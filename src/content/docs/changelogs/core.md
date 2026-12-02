@@ -24,6 +24,21 @@ Nothing yet.
 
 ---
 
+## [1.5.2] — 2026-12-02
+
+### Fixed
+
+- **Publishing a world no longer fails on `CS0246: The type or namespace name 'MenuItem'
+  could not be found`.** The prefab menu the Hub builds for you was written to
+  `Assets/FOSGenerated/`, a plain folder, so Unity compiled it into the game assembly.
+  Nothing showed in the editor, where that assembly can still see the editor API — but
+  when you uploaded your world it was rebuilt without it, and the upload stopped on
+  errors that named nothing but generated code. The file now lives in
+  `Assets/FOSGenerated/Editor/`, where it is excluded from the build, and the copy left
+  by 1.5.1 is deleted for you on the next editor reload. Nothing to do on your side.
+
+---
+
 ## [1.5.1] — 2026-11-19
 
 ### Fixed

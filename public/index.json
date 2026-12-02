@@ -136,6 +136,27 @@
           },
           "url": "https://github.com/FrankkDarko/fos-essentials-site/releases/download/core-v1.5.1/studio.frenchoasis.core-1.5.1.zip",
           "zipSHA256": "4bdf3e5ea7fbc5314d6d29d95463fbcd1e3c5aa43f3078b1e1a2d7ed9acf6ae6"
+        },
+        "1.5.2": {
+          "name": "studio.frenchoasis.core",
+          "displayName": "FOS Essentials Core",
+          "version": "1.5.2",
+          "unity": "2022.3",
+          "description": "The shared foundation of every FOS Essentials tool: base behaviour, logging, ownership, player registry, localized inspectors and the Hub.",
+          "author": {
+            "name": "French Oasis Studio",
+            "url": "https://frenchoasis.studio"
+          },
+          "documentationUrl": "https://essentials.frenchoasis.studio/packs/core/",
+          "changelogUrl": "https://essentials.frenchoasis.studio/changelogs/core/",
+          "vpmDependencies": {
+            "com.vrchat.worlds": "^3.10.4"
+          },
+          "legacyFolders": {
+            "Assets/FOS/Core": ""
+          },
+          "url": "https://github.com/FrankkDarko/fos-essentials-site/releases/download/core-v1.5.2/studio.frenchoasis.core-1.5.2.zip",
+          "zipSHA256": "d5f4b1ddf1b5379825bcc602bf38b9106825fd7bd3cd12024432bec2c61b529c"
         }
       }
     },
