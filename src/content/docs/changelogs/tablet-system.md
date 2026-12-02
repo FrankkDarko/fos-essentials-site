@@ -24,6 +24,23 @@ Nothing yet.
 
 ---
 
+## [2.3.0] — 2026-11-28
+
+### Added
+
+- **Choose what is on when an instance opens.** A new *Startup state* section on the
+  tablet's settings component lets you tick community mode, which rule set to show, and
+  the adult content objects. Until now those four switches were instance state only: every
+  instance opened with community mode off, somebody holding the permission had to turn it
+  on by hand, and if nobody did, nobody ever saw your rules. Leave everything unticked and
+  nothing changes — the behaviour, and the network traffic, are exactly what they were.
+- The inspector now warns you when a startup state cannot do what it appears to do: both
+  rule sets ticked, which are mutually exclusive and leave the standard one showing, or a
+  rule set ticked without community mode, which is the master switch for the whole
+  section.
+
+---
+
 ## [2.2.2] — 2026-11-19
 
 ### Fixed
